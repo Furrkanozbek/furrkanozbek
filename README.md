@@ -29,30 +29,6 @@ const engineer_t furkan = {
 
 **Team Leader, 2024–2025.** Led the design and development of a UAV powered by a hydrogen fuel cell (PEMFC). Presented our poster on hydrogen fuel cell integration and storage at IHTEC 2025.
 
-## 🌱 LoRa irrigation network
-
-Three STM32 boards that measure the soil and open the valve. *In development.*
-
-```mermaid
-flowchart LR
-    S["Sensor node<br/>STM32L031<br/>pH, moisture, temperature"] -- "LoRa 434 MHz" --> G["Gateway<br/>STM32G431"]
-    G -- "LoRa 434 MHz" --> V["Valve node<br/>STM32L031<br/>12 V solenoid"]
-    G -- "LTE" --> C(("Network"))
-```
-
-## 🔋 Machine learning for Li-ion batteries
-
-Estimating charge (SoC), health (SoH) and remaining life (RUL). *Two-person term project.*
-
-| Task | Data | Error |
-|---|---|---|
-| SoC | Our own battery model | 0.41–0.47% |
-| SoC | NASA cells, unseen test cell | 2.8–4.1 points |
-| SoH | NASA cells, unseen test cell | 1.59–1.73 points |
-| RUL | NASA cells, unseen test cell | about 12 cycles |
-
-The test cell is never seen in training. That makes the numbers less flattering and more honest.
-
 ## 🏭 In industry
 
 - **Prometeon Tyre Group**, Maintenance Engineering Intern, 2025–present: breakdown data analysis with SQL and Dremio, and the move to a new maintenance management system
